@@ -8,11 +8,52 @@
       font-family: Arial, sans-serif;
       color: #222;
     }
+    h2 {
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 5px;
+      margin-bottom: 20px;
+    }
+    .article {
+      font-size: 14px;
+      line-height: 1.45;
+      text-align: justify;
+    }
+    .article-img {
+      float: right;
+      margin: 0 0 8px 14px;
+      border: 1px solid #ccc;
+    }
+    .article-img img {
+      width: 150px;
+      height: auto;
+      display: block;
+    }
+    .sub-heading {
+      font-weight: bold;
+      margin-top: 4px;
+    }
+    .person-name {
+      margin-top: 2px;
+    }
   </style>
 </head>
 <body>
-  <h2>Chính trị</h2>
-  <!-- CHÈN ẢNH MINH HỌA MỤC CHÍNH TRỊ TẠI ĐÂY: <img src="chinh-tri.jpg" alt="Chính trị"> -->
-  <p>Nội dung mục Chính trị đang được cập nhật.</p>
+  <h2>Làm việc trong Bộ... online</h2>
+
+  <div class="article">
+    <div class="article-img">
+      <!-- CHÈN ẢNH MINH HỌA MỤC CHÍNH TRỊ TẠI ĐÂY (thay "lam-viec-online.jpg" bằng ảnh người làm việc bên máy tính của bạn) -->
+      <img src="lam-viec-online.jpg" alt="Làm việc trong Bộ online">
+    </div>
+    Một lãnh đạo Sở Tài nguyên - Môi trường &amp; Nhà đất Hải Phòng đã "kêu": nếu không đào tạo cán bộ gấp thì không theo kịp quy trình làm việc của Bộ nhất là áp dụng triệt để công nghệ thông tin trong giải quyết công việc rõ người, rõ việc và khoa học.
+    <div class="sub-heading">Ứng dụng công nghệ nhuần nhuyễn vào công việc</div>
+    <div class="person-name">Ông Mai Ái Trực, Bộ trưởng Bộ Tài nguyên - Môi trường (TN&amp;MT)</div>
+    Từ thời còn làm lãnh đạo tỉnh Bình Định đã áp dụng nhuần nhuyễn công nghệ thông tin trong quản lý điều hành và cũng là người đầu tiên sáng lập ra tờ Bình Định điện tử - một trong những tờ báo điện tử địa phương sớm nhất.
+  </div>
 </body>
 </html>
+```[cite: 2]
+
+Nếu bạn muốn đổi `content.html` mặc định khi mở trang sang bài **Chính trị** luôn thay vì bài **Kinh tế**, chỉ cần copy nội dung file này sang `content.html` (hoặc sửa `src="chinh-tri.html"` ở `mainFrame` trong `index.html`). Bạn có cần cập nhật thêm file nào khác trong bộ trang này không?
